@@ -1,0 +1,42 @@
+{
+  "model": "w3_hier_s778",
+  "group": "POLICY",
+  "stage": "S-train",
+  "metric": "chunk_skill_vs_mean",
+  "value": 0.743499486445639,
+  "baseline": null,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-22 13:00:12",
+  "extra": {
+    "seed": 778,
+    "repo": "lerobot/pusht_keypoints",
+    "source": "cache",
+    "obs_cols": [
+      "observation.state",
+      "observation.environment_state"
+    ],
+    "frames": 25650,
+    "train_chunks": 23219,
+    "test_chunks": 2431,
+    "test_episodes": 20,
+    "item": "HierarchicalPolicy",
+    "steps": 200000,
+    "mse_mean_baseline": 0.16857,
+    "mse_predicted_subgoal": 0.04324,
+    "mse_true_subgoal": 0.00295,
+    "subgoal_skill": 0.8614,
+    "skill_true_subgoal": 0.9825,
+    "peak_vram_gb": 0.05,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.09942465033661574,
+  "last10_loss": 0.03784812570363283,
+  "steps": 200000,
+  "gpu_h": 0.083,
+  "end": "2026-12-22 13:05:11"
+}

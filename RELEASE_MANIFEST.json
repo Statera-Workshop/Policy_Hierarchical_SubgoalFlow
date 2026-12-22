@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "w3_hier_model.pth",
+      "run": "w3_hier",
+      "sha256": "dbc884f1e44e9a97648c7393e16306b7a96175569ec67ec121ad55139112d5a2",
+      "bytes": 3874996
+    }
+  ]
+}
