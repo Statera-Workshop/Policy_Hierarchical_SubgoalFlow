@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| HierarchicalPolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.760 mean over 4 seeds (range 0.743 - 0.790) |
+| HierarchicalPolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.773 mean over 8 seeds (range 0.743 - 0.802) |
 
 ## Method
 
@@ -24,6 +24,10 @@ Paper: hierarchical goal-conditioned imitation, e.g. Nachum et al., HIRO (arXiv:
 | w3_hier_s778 | 778 | pass | chunk_skill_vs_mean | 0.743 | 0.099 -> 0.038 | 0.08 | mse_mean_baseline=0.169, steps=200000, peak_vram_gb=0.050 |
 | w3_hier_s779 | 779 | pass | chunk_skill_vs_mean | 0.749 | 0.100 -> 0.038 | 0.08 | mse_mean_baseline=0.169, steps=200000, peak_vram_gb=0.050 |
 | w3_hier_s780 | 780 | pass | chunk_skill_vs_mean | 0.790 | 0.099 -> 0.038 | 0.08 | mse_mean_baseline=0.169, steps=200000, peak_vram_gb=0.050 |
+| w3_hier_s781 | 781 | pass | chunk_skill_vs_mean | 0.802 | 0.100 -> 0.038 | 0.08 | mse_mean_baseline=0.169, steps=200000, peak_vram_gb=0.050 |
+| w3_hier_s782 | 782 | pass | chunk_skill_vs_mean | 0.765 | 0.100 -> 0.038 | 0.08 | mse_mean_baseline=0.169, steps=200000, peak_vram_gb=0.050 |
+| w3_hier_s783 | 783 | pass | chunk_skill_vs_mean | 0.802 | 0.100 -> 0.038 | 0.08 | mse_mean_baseline=0.169, steps=200000, peak_vram_gb=0.050 |
+| w3_hier_s784 | 784 | pass | chunk_skill_vs_mean | 0.772 | 0.100 -> 0.038 | 0.08 | mse_mean_baseline=0.169, steps=200000, peak_vram_gb=0.050 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
